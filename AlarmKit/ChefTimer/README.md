@@ -100,12 +100,26 @@ This is the most important step — both targets need the same `CookingMetadata`
    - ✅ ChefTimer
    - ✅ ChefTimerWidgetExtension
 
-### Step 7 — Add NSAlarmKitUsageDescription to Info.plist
+### Step 7 — Add NSAlarmKitUsageDescription to the app's Info.plist ⚠️
+
+The key belongs to the **ChefTimer app target**, the process that calls
+`requestAuthorization()`. The widget extension doesn't need it.
+
+This repo ships `ChefTimer/Info.plist` containing the key, wired up via the app target's
+**Build Settings → Info.plist File** = `ChefTimer/Info.plist`. If you're building from scratch:
 
 1. Select the **ChefTimer** target → **Info** tab
 2. Click **+** to add a new key
 3. Key: `NSAlarmKitUsageDescription`
 4. Value: `ChefTimer uses AlarmKit to alert you when your cooking timer completes, even when your phone is on silent.`
+5. Confirm it landed in the built app: Product → Show Build Folder → `ChefTimer.app/Info.plist`
+
+Don't add it as an `INFOPLIST_KEY_NSAlarmKitUsageDescription` build setting. Xcode's generated
+Info.plist only emits keys it recognises and silently drops this one, so the build succeeds but
+the key is missing at runtime.
+
+Without the key, `requestAuthorization()` throws `com.apple.AlarmKit.Alarm` error **1** and
+`authorizationState` stays `.notDetermined` — no prompt is ever shown.
 
 ### Step 8 — Set deployment targets
 
@@ -139,14 +153,13 @@ The app launches with 3 tabs:
 
 ## ✅ How to Verify It's Working
 
-### Without the AlarmKit entitlement (most developers)
+AlarmKit needs no special entitlement — only the `NSAlarmKitUsageDescription` key (Step 7) and
+the user's permission. A free Apple Developer team can run it on a physical iPhone.
 
-1. Build and run — the app will launch and display all tabs correctly
-2. Tap **Start** on any recipe
-3. `AlarmManager.requestAuthorization()` will throw — you'll see the error alert explaining the entitlement requirement
-4. All UI flows, navigation, and view code are testable this way
-
-### With the AlarmKit entitlement
+> **iOS 27.2 Simulator:** the permission prompt never appears and `requestAuthorization()`
+> returns `.denied` immediately. The simulator's `mobiletimerd` is refused by SpringBoard
+> (missing `com.apple.springboard.CFUserNotification` entitlement), so it records a denial.
+> Test alarm scheduling on a physical device on that runtime.
 
 1. Tap any recipe → **Start** → authorization prompt appears
 2. Grant permission
@@ -165,7 +178,9 @@ The app launches with 3 tabs:
 |---|---|
 | `Cannot find type 'AlarmKit'` | Confirm deployment target is iOS 26.0+ |
 | `Cannot find 'CookingMetadata'` in widget | Step 6 — add CookingMetadata.swift to widget target membership |
-| Authorization throws immediately | AlarmKit entitlement not yet granted — expected |
+| Authorization throws error 1, state stays `.notDetermined` | `NSAlarmKitUsageDescription` missing from the **app** target's built Info.plist — see Step 7 |
+| Authorization returns `.denied` with no prompt (Simulator) | iOS 27.2 simulator can't show the AlarmKit prompt — test on a device |
+| Authorization returns `.denied` on device | Previously denied — re-enable it on ChefTimer's page in the Settings app, or delete and reinstall the app |
 | No Dynamic Island visible | Use iPhone 14 Pro or newer simulator |
 | Widget extension build errors | Confirm `ChefTimerWidgetBundle.swift` is in the widget target ONLY (not app target) |
 | `AlarmManager.AlarmConfiguration` type error | Ensure `typealias` or explicit generic type is used — `AlarmManager.AlarmConfiguration<CookingMetadata>` |

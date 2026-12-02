@@ -58,12 +58,20 @@
 			);
 			target = B26E6C072FF9E1AD00606A02 /* ChefTimerWidgetExtension */;
 		};
+		B26E6C292FF9E1D800606A02 /* Exceptions for "ChefTimer" folder in "ChefTimer" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B26E6BE72FF9E13C00606A02 /* ChefTimer */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		B26E6BEA2FF9E13C00606A02 /* ChefTimer */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
+				B26E6C292FF9E1D800606A02 /* Exceptions for "ChefTimer" folder in "ChefTimer" target */,
 				B26E6C272FF9E1D800606A02 /* Exceptions for "ChefTimer" folder in "ChefTimerWidgetExtension" target */,
 			);
 			path = ChefTimer;
@@ -391,6 +399,7 @@
 				DEVELOPMENT_TEAM = 6RYRJTK7K8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChefTimer/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -425,6 +434,7 @@
 				DEVELOPMENT_TEAM = 6RYRJTK7K8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChefTimer/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
