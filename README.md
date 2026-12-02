@@ -78,5 +78,6 @@ alone.
 | 54 | [CoreData](./CoreData) | [Core Data in Practice: The Compiled Model, the Context Rules, and the Requests That Skip Them](https://hari51215.medium.com/core-data-in-practice-the-compiled-model-the-context-rules-and-the-requests-that-skip-them-de591e014db0) | [Shelfmark](./CoreData/Shelfmark) |
 | 55 | [CoreFoundation](./CoreFoundation) | [A Walk Through Core Foundation: From CFTypeRef to the Darwin Notify Center](https://hari51215.medium.com/a-walk-through-core-foundation-from-cftyperef-to-the-darwin-notify-center-36ab4e6b0c1f) | — |
 | 56 | [CoreGraphics](./CoreGraphics) | [Core Graphics from the Context Up: Paths, Pixels, PDF, and the Half iOS Never Ships](https://hari51215.medium.com/core-graphics-from-the-context-up-paths-pixels-pdf-and-the-half-ios-never-ships-290d7fda0d0c) | [InkSlate](./CoreGraphics/InkSlate) |
+| 57 | [CoreHaptics](./CoreHaptics) | [Core Haptics Ships on Devices That Can't Vibrate](https://hari51215.medium.com/core-haptics-ships-on-devices-that-cant-vibrate-f4777f653086) | — |
 
 More topics are added here as the series continues.
