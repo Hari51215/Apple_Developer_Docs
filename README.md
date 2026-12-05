@@ -79,5 +79,6 @@ alone.
 | 55 | [CoreFoundation](./CoreFoundation) | [A Walk Through Core Foundation: From CFTypeRef to the Darwin Notify Center](https://hari51215.medium.com/a-walk-through-core-foundation-from-cftyperef-to-the-darwin-notify-center-36ab4e6b0c1f) | — |
 | 56 | [CoreGraphics](./CoreGraphics) | [Core Graphics from the Context Up: Paths, Pixels, PDF, and the Half iOS Never Ships](https://hari51215.medium.com/core-graphics-from-the-context-up-paths-pixels-pdf-and-the-half-ios-never-ships-290d7fda0d0c) | [InkSlate](./CoreGraphics/InkSlate) |
 | 57 | [CoreHaptics](./CoreHaptics) | [Core Haptics Ships on Devices That Can't Vibrate](https://hari51215.medium.com/core-haptics-ships-on-devices-that-cant-vibrate-f4777f653086) | — |
+| 58 | [CoreHID](./CoreHID) | [Core HID Puts macOS Device I/O in Swift, and Leaves the Permission Check in IOKit](https://hari51215.medium.com/core-hid-puts-macos-device-i-o-in-swift-and-leaves-the-permission-check-in-iokit-9968eb85351b) | — |
 
 More topics are added here as the series continues.
