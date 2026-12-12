@@ -81,5 +81,6 @@ alone.
 | 57 | [CoreHaptics](./CoreHaptics) | [Core Haptics Ships on Devices That Can't Vibrate](https://hari51215.medium.com/core-haptics-ships-on-devices-that-cant-vibrate-f4777f653086) | — |
 | 58 | [CoreHID](./CoreHID) | [Core HID Puts macOS Device I/O in Swift, and Leaves the Permission Check in IOKit](https://hari51215.medium.com/core-hid-puts-macos-device-i-o-in-swift-and-leaves-the-permission-check-in-iokit-9968eb85351b) | — |
 | 59 | [CoreImage](./CoreImage) | [Core Image Turned My 500-Filter Chain Into One GPU Pass](https://hari51215.medium.com/core-image-turned-my-500-filter-chain-into-one-gpu-pass-6808aa62c3f9) | [Darkroom](./CoreImage/Darkroom) |
+| 60 | [CoreLocation](./CoreLocation) | [Core Location on iOS 26: A Working Tour From Permissions to Geofences](https://hari51215.medium.com/core-location-on-ios-26-a-working-tour-from-permissions-to-geofences-c9bb285995be) | [Pinpoint](./CoreLocation/Pinpoint) |
 
 More topics are added here as the series continues.
