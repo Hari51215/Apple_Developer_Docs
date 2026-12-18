@@ -83,5 +83,6 @@ alone.
 | 59 | [CoreImage](./CoreImage) | [Core Image Turned My 500-Filter Chain Into One GPU Pass](https://hari51215.medium.com/core-image-turned-my-500-filter-chain-into-one-gpu-pass-6808aa62c3f9) | [Darkroom](./CoreImage/Darkroom) |
 | 60 | [CoreLocation](./CoreLocation) | [Core Location on iOS 26: A Working Tour From Permissions to Geofences](https://hari51215.medium.com/core-location-on-ios-26-a-working-tour-from-permissions-to-geofences-c9bb285995be) | [Pinpoint](./CoreLocation/Pinpoint) |
 | 61 | [CoreMedia](./CoreMedia) | [Core Media in Swift: The Time, Buffer and Clock Types Underneath AVFoundation](https://hari51215.medium.com/core-media-in-swift-the-time-buffer-and-clock-types-underneath-avfoundation-704b52d21b9c) | — |
+| 62 | [CoreMIDI](./CoreMIDI) | [Core MIDI from the Byte Up: Clients, Ports, UMP and MIDI 2.0 in Swift](https://hari51215.medium.com/core-midi-from-the-byte-up-clients-ports-ump-and-midi-2-0-in-swift-6c7ac594af4d) | — |
 
 More topics are added here as the series continues.
