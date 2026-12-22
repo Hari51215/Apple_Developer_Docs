@@ -84,5 +84,6 @@ alone.
 | 60 | [CoreLocation](./CoreLocation) | [Core Location on iOS 26: A Working Tour From Permissions to Geofences](https://hari51215.medium.com/core-location-on-ios-26-a-working-tour-from-permissions-to-geofences-c9bb285995be) | [Pinpoint](./CoreLocation/Pinpoint) |
 | 61 | [CoreMedia](./CoreMedia) | [Core Media in Swift: The Time, Buffer and Clock Types Underneath AVFoundation](https://hari51215.medium.com/core-media-in-swift-the-time-buffer-and-clock-types-underneath-avfoundation-704b52d21b9c) | — |
 | 62 | [CoreMIDI](./CoreMIDI) | [Core MIDI from the Byte Up: Clients, Ports, UMP and MIDI 2.0 in Swift](https://hari51215.medium.com/core-midi-from-the-byte-up-clients-ports-ump-and-midi-2-0-in-swift-6c7ac594af4d) | — |
+| 63 | [CoreML](./CoreML) | [Core ML From the Model File Up: What Happens Between a .mlmodel and a Prediction](https://hari51215.medium.com/core-ml-from-the-model-file-up-what-happens-between-a-mlmodel-and-a-prediction-794aeb8c8eb0) | [Tally](./CoreML/Tally) |
 
 More topics are added here as the series continues.
