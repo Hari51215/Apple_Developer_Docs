@@ -87,5 +87,6 @@ alone.
 | 63 | [CoreML](./CoreML) | [Core ML From the Model File Up: What Happens Between a .mlmodel and a Prediction](https://hari51215.medium.com/core-ml-from-the-model-file-up-what-happens-between-a-mlmodel-and-a-prediction-794aeb8c8eb0) | [Tally](./CoreML/Tally) |
 | 64 | [CoreMotion](./CoreMotion) | [Core Motion, Class by Class: What Each Manager Measures and Where It Quietly Fails](https://hari51215.medium.com/core-motion-class-by-class-what-each-manager-measures-and-where-it-quietly-fails-11b0604895ab) | — |
 | 65 | [CoreNFC](./CoreNFC) | [Core NFC on iPhone: Reader Sessions, Tag Types, NDEF Bytes and the Gated Corners](https://hari51215.medium.com/core-nfc-on-iphone-reader-sessions-tag-types-ndef-bytes-and-the-gated-corners-b99816998280) | — |
+| 66 | [CoreServices](./CoreServices) | [What's Inside Core Services on macOS: FSEvents, Spotlight, Search Kit, Launch Services and the Carbon Leftovers](https://hari51215.medium.com/whats-inside-core-services-on-macos-fsevents-spotlight-search-kit-launch-services-and-the-33341c989651) | — |
 
 More topics are added here as the series continues.
