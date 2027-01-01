@@ -88,5 +88,6 @@ alone.
 | 64 | [CoreMotion](./CoreMotion) | [Core Motion, Class by Class: What Each Manager Measures and Where It Quietly Fails](https://hari51215.medium.com/core-motion-class-by-class-what-each-manager-measures-and-where-it-quietly-fails-11b0604895ab) | — |
 | 65 | [CoreNFC](./CoreNFC) | [Core NFC on iPhone: Reader Sessions, Tag Types, NDEF Bytes and the Gated Corners](https://hari51215.medium.com/core-nfc-on-iphone-reader-sessions-tag-types-ndef-bytes-and-the-gated-corners-b99816998280) | — |
 | 66 | [CoreServices](./CoreServices) | [What's Inside Core Services on macOS: FSEvents, Spotlight, Search Kit, Launch Services and the Carbon Leftovers](https://hari51215.medium.com/whats-inside-core-services-on-macos-fsevents-spotlight-search-kit-launch-services-and-the-33341c989651) | — |
+| 67 | [CoreSpotlight](./CoreSpotlight) | [Core Spotlight in Practice: Indexing, Querying and Maintaining Your App's Search Data](https://hari51215.medium.com/core-spotlight-in-practice-indexing-querying-and-maintaining-your-apps-search-data-ab306d203a1e) | — |
 
 More topics are added here as the series continues.
